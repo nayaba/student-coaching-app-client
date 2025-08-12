@@ -61,6 +61,11 @@ export default function App() {
 
 			{coach && (
 				<>
+        	<Section title="The Problem">
+						{coach.explain?.map((s, i) => (
+							<div key={i}>• {s}</div>
+						))}
+					</Section>
 					<Section title="Plan">
 						{coach.plan?.map((s, i) => (
 							<div key={i}>• {s}</div>
